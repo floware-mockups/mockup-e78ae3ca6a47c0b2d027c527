@@ -1,0 +1,263 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con indicatori, andamento e interventi di efficientamento.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "quadro-consumi",
+      "title": "Quadro consumi",
+      "description": "Panoramica dei consumi mensili e confronto tra edifici comunali inventati.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "−6,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici sotto obiettivo",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "06/2025",
+          "2.840 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Scuola Vela",
+          "06/2025",
+          "3.120 kWh",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Nubi",
+          "06/2025",
+          "1.460 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Centro Civico Rugiada",
+          "06/2025",
+          "2.110 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Palestra Brina",
+          "06/2025",
+          "2.760 kWh",
+          "Da verificare"
+        ],
+        [
+          "Archivio Foschia",
+          "06/2025",
+          "1.390 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Mercato Alba",
+          "06/2025",
+          "2.430 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Asilo Goccia",
+          "06/2025",
+          "2.310 kWh",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Serie mensile aggregata utile per leggere il grafico dei consumi e delle variazioni.",
+      "metrics": [
+        {
+          "label": "Consumo medio",
+          "value": "20.115 kWh"
+        },
+        {
+          "label": "Mese più basso",
+          "value": "Aprile"
+        },
+        {
+          "label": "Mese più alto",
+          "value": "Gennaio"
+        },
+        {
+          "label": "Riduzione da gennaio",
+          "value": "12,4%"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Gennaio 2025",
+          "22.980 kWh",
+          "+4,1%",
+          "Da verificare"
+        ],
+        [
+          "Febbraio 2025",
+          "21.640 kWh",
+          "−5,8%",
+          "In obiettivo"
+        ],
+        [
+          "Marzo 2025",
+          "20.310 kWh",
+          "−6,1%",
+          "In obiettivo"
+        ],
+        [
+          "Aprile 2025",
+          "18.760 kWh",
+          "−7,6%",
+          "In obiettivo"
+        ],
+        [
+          "Maggio 2025",
+          "19.540 kWh",
+          "+4,2%",
+          "In obiettivo"
+        ],
+        [
+          "Giugno 2025",
+          "18.420 kWh",
+          "−5,7%",
+          "In obiettivo"
+        ],
+        [
+          "Luglio 2025",
+          "18.930 kWh",
+          "+2,8%",
+          "In obiettivo"
+        ],
+        [
+          "Agosto 2025",
+          "20.340 kWh",
+          "+7,5%",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Elenco degli immobili e dei rispettivi consumi di riferimento per il monitoraggio.",
+      "metrics": [
+        {
+          "label": "Immobili attivi",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio edificio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "In obiettivo",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo medio",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.670 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.080 kWh",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.520 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Centro Civico Rugiada",
+          "Servizi",
+          "2.060 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Palestra Brina",
+          "Sport",
+          "2.810 kWh",
+          "Da verificare"
+        ],
+        [
+          "Archivio Foschia",
+          "Uffici",
+          "1.430 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Mercato Alba",
+          "Servizi",
+          "2.380 kWh",
+          "In obiettivo"
+        ],
+        [
+          "Asilo Goccia",
+          "Istruzione",
+          "2.470 kWh",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo medio",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
